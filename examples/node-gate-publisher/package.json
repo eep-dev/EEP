@@ -12,7 +12,7 @@
         "ws": "^8.23.1"
     },
     "devDependencies": {
-        "tsx": "^4.23.15",
+        "tsx": "^4.23.16",
         "typescript": "^5.0.0",
         "@types/ws": "^8.18.2"
     }
